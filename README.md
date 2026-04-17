@@ -1,18 +1,16 @@
-Infrastructure Monitoring Stack with Prometheus & Grafana📊🚀
+# Infrastructure Monitoring Stack with Prometheus & Grafana📊🚀
 
 This project demonstrates a centralized monitoring solution for server infrastructure. It uses Prometheus to collect system metrics, Node Exporter to expose hardware/OS statistics, and Grafana to visualize the data through professional-grade dashboards.
 
 
-🛠️ Tech Stack
-Monitoring: Prometheus
+## 🛠️ Tech Stack
 
-Visualization: Grafana
+* **Monitoring:** Prometheus
+* **Visualization:** Grafana
+* **Metrics Exporter:** Node Exporter
+* **Containerization:** Docker & Docker Compose
 
-Metrics Exporter: Node Exporter
-
-Containerization: Docker & Docker Compose
-
-🏗️ System Architecture
+## 🏗️ System Architecture
 The monitoring stack is composed of three main services running in a unified Docker network:
 
 Node Exporter: A Prometheus exporter for hardware and OS metrics. It runs on the host machine (or as a container) and exposes metrics like CPU, Memory, and Disk usage on port 9100.
